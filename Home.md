@@ -1,1 +1,1 @@
-Welcome to the image-halt wiki!
+[[Specification|Spec]]
