@@ -125,9 +125,9 @@ the server.
 **Good:**
 
 - It allow us to cancel the image loading by removing the `src` attribute or by
-changing the `src` attribute to a data:uri string.
+changing the `src` attribute
 - Async fetching
-- No limite by the same origin policy
+- No limited by the same origin policy
 
 **Bad:** Safari does not stop previous connections by changing the `src`
 attribute.
@@ -138,9 +138,8 @@ attribute.
 
 We can use [`window.stop`][window.stop] to stop window loading.
 
-**Bad:** This will stop any other connections in curse, such as ajax requests,
-large images, socket connections, new windows, and other objects whose loading
-is deferred.
+**Bad:** This will stop large images, new windows, and other objects whose 
+loading is deferred.
 
 ---
 
